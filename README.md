@@ -33,7 +33,7 @@ I'm exploring how far AI coding tools can take a single developer. The agents wr
 <td width="50%" valign="top">
 <br>
 <dl><dd>
-<a href="https://zsombornagy.github.io/autumn-wanderer/"><img src="previews/autumn-wanderer.webp" alt="A traveller in a straw hat walks through a sunlit autumn valley"></a>
+<a href="https://zsombornagy.github.io/autumn-wanderer/"><img src="previews/autumn-wanderer.webp" alt="A torii gate reflected in a sunlit lake surrounded by autumn trees and mountains"></a>
 <h3>Autumn Wanderer</h3>
 <p>A 3D valley to walk through in your browser, in changing weather, by day and night. No game engine and no asset files. Every model, texture and sound is made by code.</p>
 <p><a href="https://zsombornagy.github.io/autumn-wanderer/"><b>Walk through it</b></a> · <a href="https://github.com/zsombornagy/autumn-wanderer">Source</a></p>
