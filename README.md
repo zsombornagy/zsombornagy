@@ -91,4 +91,4 @@ I'm exploring how far AI coding tools can take a single developer. The agents wr
 </tr>
 </table>
 
-My released apps and games are at **[zsombor42.dev](https://zsombor42.dev/#work)**.
+See more of my work at **[zsombor42.dev](https://zsombor42.dev/#work)**.
