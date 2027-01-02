@@ -89,17 +89,6 @@ I'm exploring how far AI coding tools can take a single developer. The agents wr
 </dd></dl>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<br>
-<dl><dd>
-<a href="https://zsombornagy.github.io/pirate-ship-maker/"><img src="previews/pirate-ship-maker.webp" alt="A red galleon rotates beside the controls for shaping its hull"></a>
-<h3>Pirate Ship Maker</h3>
-<p>Design a pirate ship in your browser, then 3D print it in one piece or as a kit.</p>
-<p><a href="https://zsombornagy.github.io/pirate-ship-maker/"><b>Try it</b></a> · <a href="https://github.com/zsombornagy/pirate-ship-maker">Source</a></p>
-</dd></dl>
-</td>
-</tr>
 </table>
 
 My released apps and games are at **[zsombor42.dev](https://zsombor42.dev/#work)**.
