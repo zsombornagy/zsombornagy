@@ -10,12 +10,23 @@ I'm exploring how far AI coding tools can take a single developer. The agents wr
 
 <table>
 <tr>
-<td colspan="2" align="center">
+<td width="50%" valign="top">
 <br>
-<a href="https://zsombornagy.github.io/honk-city/"><img src="https://raw.githubusercontent.com/zsombornagy/honk-city/main/docs/images/film.webp" alt="Delivering pizza, driving mountain roads and flying over the island in Honk City"></a>
+<dl><dd>
+<a href="https://zsombornagy.github.io/honk-city/"><img src="previews/honk-city.webp" alt="Delivering pizza, driving mountain roads and flying over the island in Honk City"></a>
 <h3>Honk City</h3>
 <p>Deliver pizzas, race through the mountains or take a plane up for a look around. Explore the island solo or with friends on the same Wi-Fi.</p>
 <p><a href="https://zsombornagy.github.io/honk-city/"><b>Play</b></a> · <a href="https://github.com/zsombornagy/honk-city">Source</a></p>
+</dd></dl>
+</td>
+<td width="50%" valign="top">
+<br>
+<dl><dd>
+<a href="https://zsombornagy.github.io/analog-synth/"><img src="previews/analog-synth.webp" alt="Switching synths, adjusting the filter and entering notes in Afterglow’s tracker before playback"></a>
+<h3>Afterglow</h3>
+<p>Six synthesizers modelled on 1970s and 80s classics, a drum machine and a music tracker, all in your browser.</p>
+<p><a href="https://zsombornagy.github.io/analog-synth/"><b>Play</b></a> · <a href="https://github.com/zsombornagy/analog-synth">Source</a></p>
+</dd></dl>
 </td>
 </tr>
 <tr>
@@ -51,23 +62,14 @@ I'm exploring how far AI coding tools can take a single developer. The agents wr
 <td width="50%" valign="top">
 <br>
 <dl><dd>
-<a href="https://zsombornagy.github.io/analog-synth/"><img src="previews/analog-synth.webp" alt="Switching instruments in Afterglow"></a>
-<h3>Afterglow</h3>
-<p>Six synthesizers modelled on 1970s and 80s classics, a drum machine and a music tracker, all in your browser.</p>
-<p><a href="https://zsombornagy.github.io/analog-synth/"><b>Play</b></a> · <a href="https://github.com/zsombornagy/analog-synth">Source</a></p>
-</dd></dl>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<br>
-<dl><dd>
-<a href="https://zsombornagy.github.io/escape-from-barnacle-bay/"><img src="https://raw.githubusercontent.com/zsombornagy/escape-from-barnacle-bay/main/docs/images/trailer.gif" alt="Fennimore, a ship's cook, talks to a crab on the beach, crosses the island and meets Captain Hardtack in the tavern"></a>
+<a href="https://zsombornagy.github.io/escape-from-barnacle-bay/"><img src="previews/escape-from-barnacle-bay.webp" width="100%" alt="Fennimore, a ship's cook, talks to a crab on the beach, crosses the island and meets Captain Hardtack in the tavern"></a>
 <h3>Escape from Barnacle Bay</h3>
 <p>A point-and-click pirate adventure with original pixel art and full voice acting. There's also a <a href="https://zsombornagy.github.io/escape-from-barnacle-bay-c64/">Commodore 64 version</a>, written in C and 6502 assembly.</p>
 <p><a href="https://zsombornagy.github.io/escape-from-barnacle-bay/"><b>Play</b></a> · <a href="https://github.com/zsombornagy/escape-from-barnacle-bay">Source</a></p>
 </dd></dl>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <br>
 <dl><dd>
@@ -77,8 +79,6 @@ I'm exploring how far AI coding tools can take a single developer. The agents wr
 <p><a href="https://zsombornagy.github.io/retro-football/"><b>Play</b></a> · <a href="https://github.com/zsombornagy/retro-football">Source</a></p>
 </dd></dl>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <br>
 <dl><dd>
@@ -88,6 +88,8 @@ I'm exploring how far AI coding tools can take a single developer. The agents wr
 <p><a href="https://zsombornagy.github.io/hearthline/"><b>Try it</b></a> · <a href="https://github.com/zsombornagy/hearthline">Source</a></p>
 </dd></dl>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <br>
 <dl><dd>
