@@ -82,7 +82,7 @@ I'm exploring how far AI coding tools can take a single developer. The agents wr
 <td width="50%" valign="top">
 <br>
 <dl><dd>
-<a href="https://zsombornagy.github.io/hearthline/"><img src="previews/hearthline.webp" alt="Orbiting a two-storey house in the Hearthline editor"></a>
+<a href="https://zsombornagy.github.io/hearthline/"><img src="previews/hearthline.webp" alt="Cutaway views of both floors and a first-person walk through the furnished living room and kitchen in Hearthline"></a>
 <h3>Hearthline</h3>
 <p>Design a house, furnish it, shape the garden, then walk through it in first person.</p>
 <p><a href="https://zsombornagy.github.io/hearthline/"><b>Try it</b></a> · <a href="https://github.com/zsombornagy/hearthline">Source</a></p>
